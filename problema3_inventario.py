@@ -44,3 +44,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+py problema3_inventario.py
